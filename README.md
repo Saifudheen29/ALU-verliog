@@ -33,9 +33,7 @@ The ALU accepts two 8-bit operands and a 3-bit opcode. Based on the selected opc
 
 ![ALU Architecture](<ALU architecture.jpg>)
 
-## ALU Operation Diagram
 
-![ALU Operation Diagram](<ALU Ip Op Reg diagram.jpg>)
 
 ## Verilog Implementation
 
